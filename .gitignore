@@ -1,0 +1,5 @@
+test.txt
+new_test.txt
+file_hashes.json
+__pycache__/
+*.pyc
